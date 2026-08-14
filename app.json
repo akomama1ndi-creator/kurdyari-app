@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "کوردیاری",
+    "slug": "kurdyari",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.kurdyari"
+    },
+    "android": {
+      "package": "com.yourname.kurdyari",
+      "adaptiveIcon": {
+        "backgroundColor": "#1B4332"
+      }
+    }
+  }
+}
